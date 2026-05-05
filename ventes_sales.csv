@@ -1,0 +1,56 @@
+date,produit,region,categorie,quantite,prix_unitaire,montant,commercial
+2024-01-05,Laptop Pro,Île-de-France,Informatique,3,1200,3600,Alice M.
+2024-01-07,smartphone x,PACA,Mobile,5,650,3250,Karim B.
+2024-01-07,smartphone x,PACA,Mobile,5,650,3250,Karim B.
+2024-01-10,Tablette Air,Auvergne-Rhône-Alpes,,2,450,900,Lucie D.
+2024-01-12,Écouteurs BT,Île-de-France,Audio,,120,,Thomas R.
+2024-01-15,LAPTOP PRO,Grand Est,Informatique,2,1200,2400,nadia k.
+2024-01-18,Montre Smart,PACA,Wearable,4,280,1120,Alice M.
+2024-01-20,Smartphone X,Île-de-France,Mobile,8,650,5200,Karim B.
+2024-01-22,tablette air,Île-de-France,Informatique,3,450,1350,Lucie D.
+2024-01-22,tablette air,Île-de-France,Informatique,3,450,1350,Lucie D.
+2024-01-25,Écouteurs BT,Grand Est,Audio,15,120,1800,Thomas R.
+2024-01-28,Laptop Pro,paca,Informatique,4,1200,4800,Nadia K.
+2024-02-02,Smartphone X,Auvergne-Rhône-Alpes,Mobile,six,650,,Alice M.
+2024-02-05,Montre Smart,Île-de-France,Wearable,7,280,1960,Karim B.
+2024-02-08,Laptop Pro,Île-de-France,Informatique,5,1200,6000,Lucie D.
+2024-02-10,Tablette Air,PACA,Informatique,4,450,1800,Thomas R.
+2024-02-13,Écouteurs BT,Auvergne-Rhône-Alpes,Audio,12,120,1440,Nadia K.
+2024-02-15,Smartphone X,Grand Est,Mobile,9,650,5850,Alice M.
+,Montre Smart,PACA,Wearable,3,280,840,Karim B.
+2024-02-20,Laptop Pro,Grand Est,Informatique,2,1200,2400,Lucie D.
+2024-02-22,Tablette Air,Île-de-France,,6,450,2700,Thomas R.
+2024-02-25,Écouteurs BT,PACA,Audio,20,120,2400,Nadia K.
+2024-03-01,laptop pro,Auvergne-Rhône-Alpes,Informatique,3,1200,3600,Alice M.
+2024-03-04,Smartphone X,Île-de-France,Mobile,11,650,7150,Karim B.
+2024-03-07,Montre Smart,Grand Est,Wearable,5,280,1400,Lucie D.
+2024-03-10,Tablette Air,PACA,Informatique,2,450,900,Thomas R.
+2024-03-10,Tablette Air,PACA,Informatique,2,450,900,Thomas R.
+2024-03-12,Écouteurs BT,Île-de-France,Audio,18,120,2160,Nadia K.
+2024-03-15,Laptop Pro,PACA,Informatique,6,1200,7200,Alice M.
+2024-03-18,Smartphone X,Grand Est,Mobile,4,650,2600,Karim B.
+2024-03-20,Tablette Air,Auvergne-Rhône-Alpes,Informatique,5,450,2250,Lucie D.
+2024-03-22,Montre Smart,Île-de-France,Wearable,,280,,Thomas R.
+2024-03-25,Écouteurs BT,Grand Est,Audio,25,120,3000,Nadia K.
+2024-03-28,Laptop Pro,Île-de-France,Informatique,4,1200,4800,Alice M.
+2024-04-02,Smartphone X,PACA,Mobile,7,650,4550,Karim B.
+2024-04-05,Montre Smart,Auvergne-Rhône-Alpes,Wearable,6,280,1680,Lucie D.
+2024-04-08,LAPTOP PRO,Grand Est,Informatique,3,1200,3600,Thomas R.
+2024-04-08,LAPTOP PRO,Grand Est,Informatique,3,1200,3600,Thomas R.
+2024-04-10,Tablette Air,Île-de-France,Informatique,4,450,1800,Nadia K.
+2024-04-13,Écouteurs BT,PACA,Audio,14,120,1680,Alice M.
+2024-04-15,Smartphone X,Île-de-France,Mobile,10,650,6500,Karim B.
+2024-04-18,Laptop Pro,Auvergne-Rhône-Alpes,Informatique,5,1200,6000,Lucie D.
+2024-04-20,Montre Smart,grand est,Wearable,4,280,1120,Thomas R.
+2024-04-22,Tablette Air,PACA,Informatique,7,450,3150,Nadia K.
+2024-05-01,Écouteurs BT,Île-de-France,Audio,22,120,2640,Alice M.
+2024-05-04,Laptop Pro,PACA,Informatique,7,1200,8400,Karim B.
+2024-05-07,Smartphone X,Auvergne-Rhône-Alpes,Mobile,5,650,3250,Lucie D.
+2024-05-10,Tablette Air,Grand Est,Informatique,3,450,1350,Thomas R.
+2024-05-12,Montre Smart,Île-de-France,Wearable,9,280,2520,Nadia K.
+2024-05-15,Laptop Pro,Île-de-France,Informatique,8,1200,9600,Alice M.
+2024-05-15,Laptop Pro,Île-de-France,Informatique,8,1200,9600,Alice M.
+2024-05-18,Écouteurs BT,PACA,Audio,16,120,1920,Karim B.
+2024-05-20,Smartphone X,Grand Est,Mobile,6,650,3900,Lucie D.
+2024-05-22,Tablette Air,Île-de-France,Informatique,5,450,2250,Thomas R.
+2024-05-25,Montre Smart,PACA,Wearable,4,280,1120,Nadia K.
